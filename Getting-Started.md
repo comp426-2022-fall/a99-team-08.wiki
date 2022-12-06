@@ -1,0 +1,1 @@
+This page will detail to the user how to begin using our project.
